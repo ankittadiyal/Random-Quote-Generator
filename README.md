@@ -7,7 +7,6 @@ A simple Random Quote Generator built using **HTML** and **JavaScript**. This pr
 * Generate a random quote with one click
 * Simple and clean interface
 * Fast and lightweight
-* Beginner-friendly JavaScript project
 
 ## Technologies Used
 
